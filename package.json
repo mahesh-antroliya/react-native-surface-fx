@@ -1,0 +1,44 @@
+{
+  "name": "react-native-surface-fx",
+  "version": "0.1.0",
+  "description": "Glow, elevation, neumorphic, inner-shadow and filter effects for React Native, built only on the built-in boxShadow and filter styles. No native code, no dependencies.",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "src",
+    "example/App.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "rm -rf lib && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "react-native",
+    "box-shadow",
+    "boxShadow",
+    "filter",
+    "glow",
+    "shadow",
+    "elevation",
+    "neumorphism",
+    "inner-shadow",
+    "new-architecture"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.76.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "react": "^19.3.0",
+    "react-native": "^0.89.1",
+    "typescript": "^5.9.3"
+  }
+}
